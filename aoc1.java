@@ -2049,7 +2049,7 @@ class Main {
     }
 
     static double mostInMap(HashMap<Double, Double> map) {
-        double maxValue = max(map.values());
+        double maxValue = Collections.max(map.values());
 
         for (double val : map.keySet()) {
             if (map.get(val) == maxValue) return val;
@@ -2058,10 +2058,4 @@ class Main {
         return 0;
     }
 
-    static double max(Collection<Double> numbers) {
-        double output = list.get(0);
-
-
-        return output;
-    }
 }

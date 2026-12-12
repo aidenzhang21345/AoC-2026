@@ -59,11 +59,4 @@ class Main {
         return output;
     }
 
-    static String constructOptimalPattern() {
-        String[] removed = {};
-
-        for (int i = 0; i < 6; i++) {
-
-        }
-    }
 }
